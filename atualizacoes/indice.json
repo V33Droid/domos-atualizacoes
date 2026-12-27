@@ -1,0 +1,27 @@
+{
+  "produto": "DomOS",
+  "chave_id": "0b185d193eb88584",
+  "gerado_em": "2026-12-27T23:00:53.627394+00:00",
+  "expira_em": "2027-06-25T23:00:53.627394+00:00",
+  "pacotes": [
+    {
+      "versao_nova": "2.2.1",
+      "sequencia": 1,
+      "tamanho_pacote": 1469,
+      "sha256_pacote": "e115c8b30bc847f77e744172c47bc025beca36b40ba41be931828fc1b2f08aab",
+      "pacote_url": "https://github.com/V33Droid/domos-atualizacoes/releases/download/v2.2.1/domos-2.2.1-seq1.domupd",
+      "descricao": "Índice de teste assinado",
+      "mudancas": [
+        "Teste de atualização criptografada"
+      ],
+      "notas": "",
+      "dependencias": {},
+      "versoes_base_aceitas": [
+        "2.2"
+      ],
+      "arquitetura": "x86_64",
+      "reinicio_necessario": false
+    }
+  ],
+  "assinatura_hex": "8b0a6181fbca19902d1817237c9be42a8a1d2a9ffba1c47da59a3e85ed7a5358a21d9be23ce59d371c310bb141fd1de13eede66cdfdad88ded5bcb990236a102"
+}
