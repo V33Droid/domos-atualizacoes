@@ -2,8 +2,8 @@
   "arquitetura": "x86_64",
   "chave_id": "0b185d193eb88584",
   "descricao": "Atualização do bot DomOS-V1.0",
-  "expira_em": "2027-06-26T23:49:53Z",
-  "gerado_em": "2026-12-28T23:49:53Z",
+  "expira_em": "2027-06-26T23:54:18Z",
+  "gerado_em": "2026-12-28T23:54:18Z",
   "mudancas": [
     "Correção: verificar atualizações aceita o índice publicado",
     "Importar e Sair na janela de servidores",
@@ -11,12 +11,12 @@
     "Bot recém-instalado não oferece atualização dele mesmo",
     "Foco e cursor preservados ao sair e voltar da janela"
   ],
-  "pacote_url": "https://raw.githubusercontent.com/V33Droid/domos-atualizacoes/main/atualizacoes/domos-bot-1.0-seq6.domupd.b64",
+  "pacote_url": "https://raw.githubusercontent.com/V33Droid/domos-atualizacoes/main/atualizacoes/domos-bot-1.0-seq8.domupd.b64",
   "produto": "DomOS-V",
   "reinicio_necessario": true,
-  "sequencia": 6,
-  "sha256_pacote": "ac9575c007cd0042e66ff55b8bbf85da253eb3eded3ba0202770584b0c8fe0da",
-  "tamanho_pacote": 765409,
+  "sequencia": 8,
+  "sha256_pacote": "d825249c243c1cdbdac4c44e6b167afbd6cca7f314838ba0fed076afe1756959",
+  "tamanho_pacote": 765921,
   "versao_nova": "1.0"
 }
-292fa105807d7602d4cf28b526434ec9f8f5c8852bfe43a51974a4248d1d79fc8e79fe6c229a97a5fc862889168dfb963d516b7e6a2d537f484d50432b964f0c
+4565fbea33c072ebf17e636b0ea161b6f7d9349e4a46db0f3b075ed89d3b250604b92503fb57b4cc801270b88b5f2e3a093c68ca1cc1607a3084a7528d0ff80d
