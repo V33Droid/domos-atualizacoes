@@ -1,16 +1,16 @@
 {
   "produto": "DomOS",
   "chave_id": "0b185d193eb88584",
-  "gerado_em": "2026-12-27T23:00:53.627394+00:00",
-  "expira_em": "2027-06-25T23:00:53.627394+00:00",
+  "gerado_em": "2026-12-28T16:23:37.157676+00:00",
+  "expira_em": "2027-06-26T16:23:37.157676+00:00",
   "pacotes": [
     {
       "versao_nova": "2.2.1",
-      "sequencia": 1,
-      "tamanho_pacote": 1469,
-      "sha256_pacote": "e115c8b30bc847f77e744172c47bc025beca36b40ba41be931828fc1b2f08aab",
-      "pacote_url": "https://github.com/V33Droid/domos-atualizacoes/releases/download/v2.2.1/domos-2.2.1-seq1.domupd",
-      "descricao": "Índice de teste assinado",
+      "sequencia": 17,
+      "tamanho_pacote": 1515,
+      "sha256_pacote": "6c325c178a2a094837bd46524948f7442a1dd42ad1c3395df9bcc9bb6f0a11ff",
+      "pacote_url": "https://github.com/V33Droid/domos-atualizacoes/releases/download/v2.2.1/domos-2.2.1-seq17.domupd",
+      "descricao": "Atualização de teste criptografada e assinada",
       "mudancas": [
         "Teste de atualização criptografada"
       ],
@@ -23,5 +23,5 @@
       "reinicio_necessario": false
     }
   ],
-  "assinatura_hex": "8b0a6181fbca19902d1817237c9be42a8a1d2a9ffba1c47da59a3e85ed7a5358a21d9be23ce59d371c310bb141fd1de13eede66cdfdad88ded5bcb990236a102"
+  "assinatura_hex": "4ad80b75850dedb78c444f43ef19d2a90f46876f6a6838515b1eda1a7a295a2afa4978aab893ea57ec2ca65fb60952b118dde49c5735f38ba20b0ad99b279d06"
 }
