@@ -2,20 +2,18 @@
   "arquitetura": "x86_64",
   "chave_id": "0b185d193eb88584",
   "descricao": "Atualização do bot DomOS-V1.0",
-  "expira_em": "2027-06-27T05:36:45Z",
-  "gerado_em": "2026-12-29T05:36:45Z",
+  "expira_em": "2027-06-27T05:54:19Z",
+  "gerado_em": "2026-12-29T05:54:19Z",
   "mudancas": [
-    "Volume máximo sem limite de 200: pode pôr qualquer volume nas configurações, salva, persiste e o comando v respeita o teto escolhido",
-    "Corrigido voltar a abrir duas janelas: lista de servidores oculta não reaparece atrás do servidor",
-    "Avançar e Retroceder agora são caixas separadas nas configurações, com valores diferentes salvos; + usa avançar e - usa retroceder",
-    "Inclui seq14: verificar atualizações sem cache, janela de atualização sozinha, atualizar em segundo plano e voltar ao TeamTalk ao reiniciar"
+    "Corrigido o erro de ponto de entrada TaskDialogIndirect no Windows Lite: o bot abre mesmo sem comctl32 v6, com janela de atualização acessível de reserva",
+    "Mantém tudo da seq15: verificar sem cache, janela sozinha, segundo plano voltando ao TeamTalk, volume sem limite, janela única, avançar e retroceder separados, recomendadas e busca corrigida"
   ],
-  "pacote_url": "https://raw.githubusercontent.com/V33Droid/domos-atualizacoes/main/atualizacoes/domos-bot-1.0-seq15.domupd.b64",
+  "pacote_url": "https://raw.githubusercontent.com/V33Droid/domos-atualizacoes/main/atualizacoes/domos-bot-1.0-seq16.domupd.b64",
   "produto": "DomOS-V",
   "reinicio_necessario": true,
-  "sequencia": 15,
-  "sha256_pacote": "f0f885743fcdc7cb8faf61a0a08df4d7cd13e012d798950ee766407aded1090c",
-  "tamanho_pacote": 886990,
+  "sequencia": 16,
+  "sha256_pacote": "b09f1fc4a98a7913aa08ca11a825a872f415e07362e9c31d87f04b50945ebd01",
+  "tamanho_pacote": 903194,
   "versao_nova": "1.0"
 }
-cad7ae0d9288cf827eda9689c704738db927a31021408a9fd7d68fe5ec96efc8fc2d4ee91515898074a42e6cc1f5a9deca1c3a52964076449de0d67e2b528c0b
+b96fb736af9559f0f9fd62bd571d04f36cbbf561e9e7e1d502e324ed0b697a010e68e8743924a01e2894013a053a1989ff73076f9b0b5ca0f83fff62a3cb4609
