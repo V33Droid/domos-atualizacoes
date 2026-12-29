@@ -2,21 +2,20 @@
   "arquitetura": "x86_64",
   "chave_id": "0b185d193eb88584",
   "descricao": "Atualização do bot DomOS-V1.0",
-  "expira_em": "2027-06-27T00:49:14Z",
-  "gerado_em": "2026-12-29T00:49:14Z",
+  "expira_em": "2027-06-27T04:23:51Z",
+  "gerado_em": "2026-12-29T04:23:51Z",
   "mudancas": [
-    "Uma janela só: conectar oculta a lista de servidores, F2 volta para a lista com o servidor selecionado e focado",
-    "Novo comando t (ou tempo): mostra o tempo atual e o total da música, no privado e no canal",
-    "Abrir o bot de novo traz a janela já aberta, sem duplicar lista nem servidor",
-    "Correção do idioma do yt-dlp (lang=pt): playlist e reserva não quebram mais",
-    "Atualização preserva configurações, servidores e logs"
+    "Busca exata: mc cadu trampulim acha a oficial trampolim, sem cover, remix, slowed, nightcore ou ao vivo não pedidos",
+    "Novo comando rec: faixas recomendadas numeradas no privado, rec NÚMERO toca e rec +NÚMERO enfileira",
+    "Configurações: Tocar faixas recomendadas ligado/desligado, salva e persiste; ligado continua quando a fila acabar, desligado para como antes",
+    "Atualização mostra versão, sequência e o que será atualizado antes de confirmar, preservando configurações e servidores"
   ],
-  "pacote_url": "https://raw.githubusercontent.com/V33Droid/domos-atualizacoes/main/atualizacoes/domos-bot-1.0-seq12.domupd.b64",
+  "pacote_url": "https://raw.githubusercontent.com/V33Droid/domos-atualizacoes/main/atualizacoes/domos-bot-1.0-seq13.domupd.b64",
   "produto": "DomOS-V",
   "reinicio_necessario": true,
-  "sequencia": 12,
-  "sha256_pacote": "ebd3170b92532f13fc5bb10cb82cc76532ad95026f9584adc3e06a6d770e0067",
-  "tamanho_pacote": 655988,
+  "sequencia": 13,
+  "sha256_pacote": "aecc8694af9988c94408ce3fa9036a1562753b674bb220a6f40160cdc8239dd9",
+  "tamanho_pacote": 887474,
   "versao_nova": "1.0"
 }
-98668c89a0a7860bc383a26b5b7d22a6e367c69291f254c8570f360bd7f26191f8c0b0ba19143876051a2c74bb7bbc367bc2cc1e5750836ccd94114e629dce09
+4dbda195745f837e6d71b00c5ae6d80314c8d1b197df7965101e80481def709b31d9c99bd9dc82b276dd369855ab65989caa63925e1a8f19d2aa5bede8080c0a
