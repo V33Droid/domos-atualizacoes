@@ -2,20 +2,21 @@
   "arquitetura": "x86_64",
   "chave_id": "0b185d193eb88584",
   "descricao": "Atualização do bot DomOS-V1.0",
-  "expira_em": "2027-06-27T00:42:46Z",
-  "gerado_em": "2026-12-29T00:42:46Z",
+  "expira_em": "2027-06-27T00:49:14Z",
+  "gerado_em": "2026-12-29T00:49:14Z",
   "mudancas": [
     "Uma janela só: conectar oculta a lista de servidores, F2 volta para a lista com o servidor selecionado e focado",
     "Novo comando t (ou tempo): mostra o tempo atual e o total da música, no privado e no canal",
     "Abrir o bot de novo traz a janela já aberta, sem duplicar lista nem servidor",
+    "Correção do idioma do yt-dlp (lang=pt): playlist e reserva não quebram mais",
     "Atualização preserva configurações, servidores e logs"
   ],
-  "pacote_url": "https://raw.githubusercontent.com/V33Droid/domos-atualizacoes/main/atualizacoes/domos-bot-1.0-seq11.domupd.b64",
+  "pacote_url": "https://raw.githubusercontent.com/V33Droid/domos-atualizacoes/main/atualizacoes/domos-bot-1.0-seq12.domupd.b64",
   "produto": "DomOS-V",
   "reinicio_necessario": true,
-  "sequencia": 11,
-  "sha256_pacote": "1f745e16abfcb5be7ce08231d57374f087ee72e636b922a7c452d8baca6f5b02",
-  "tamanho_pacote": 655902,
+  "sequencia": 12,
+  "sha256_pacote": "ebd3170b92532f13fc5bb10cb82cc76532ad95026f9584adc3e06a6d770e0067",
+  "tamanho_pacote": 655988,
   "versao_nova": "1.0"
 }
-6151f201e17e572a468b51494d3698a17256c5eb0c6ff971a4d20e50963ec842a53722927d1a55ddf6efacae9ef074282ba339155beeb7a11046544f8b096506
+98668c89a0a7860bc383a26b5b7d22a6e367c69291f254c8570f360bd7f26191f8c0b0ba19143876051a2c74bb7bbc367bc2cc1e5750836ccd94114e629dce09
