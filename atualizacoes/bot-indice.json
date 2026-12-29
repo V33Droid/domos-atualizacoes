@@ -2,20 +2,21 @@
   "arquitetura": "x86_64",
   "chave_id": "0b185d193eb88584",
   "descricao": "Atualização do bot DomOS-V1.0",
-  "expira_em": "2027-06-27T04:23:51Z",
-  "gerado_em": "2026-12-29T04:23:51Z",
+  "expira_em": "2027-06-27T05:28:44Z",
+  "gerado_em": "2026-12-29T05:28:44Z",
   "mudancas": [
-    "Busca exata: mc cadu trampulim acha a oficial trampolim, sem cover, remix, slowed, nightcore ou ao vivo não pedidos",
-    "Novo comando rec: faixas recomendadas numeradas no privado, rec NÚMERO toca e rec +NÚMERO enfileira",
-    "Configurações: Tocar faixas recomendadas ligado/desligado, salva e persiste; ligado continua quando a fila acabar, desligado para como antes",
-    "Atualização mostra versão, sequência e o que será atualizado antes de confirmar, preservando configurações e servidores"
+    "Corrigido verificar atualizações com o bot aberto dizer já atualizado: índice nunca vem do cache, sempre confere na rede",
+    "Atualização lançada com o bot aberto abre a janela sozinha na tela, mostrando o que será atualizado",
+    "Nova opção Atualizar em segundo plano, sem travar o bot, além de Atualizar agora e Depois",
+    "Ao reiniciar depois de atualizar, o bot volta para o TeamTalk, para o canal onde estava, retomando a música de onde estava",
+    "Inclui a seq13: busca mc cadu trampulim achando a oficial e faixas recomendadas no comando rec e nas configurações"
   ],
-  "pacote_url": "https://raw.githubusercontent.com/V33Droid/domos-atualizacoes/main/atualizacoes/domos-bot-1.0-seq13.domupd.b64",
+  "pacote_url": "https://raw.githubusercontent.com/V33Droid/domos-atualizacoes/main/atualizacoes/domos-bot-1.0-seq14.domupd.b64",
   "produto": "DomOS-V",
   "reinicio_necessario": true,
-  "sequencia": 13,
-  "sha256_pacote": "aecc8694af9988c94408ce3fa9036a1562753b674bb220a6f40160cdc8239dd9",
-  "tamanho_pacote": 887474,
+  "sequencia": 14,
+  "sha256_pacote": "361c7ec1aef84f6aad01bb0e766eabd32c652e5ea00c03ae1d4db8c936afab07",
+  "tamanho_pacote": 882435,
   "versao_nova": "1.0"
 }
-4dbda195745f837e6d71b00c5ae6d80314c8d1b197df7965101e80481def709b31d9c99bd9dc82b276dd369855ab65989caa63925e1a8f19d2aa5bede8080c0a
+16ce1048551b9965654a4711cc77fbfa0402dce6ec79cbf5a6805779e7722ce2f6678e4c2a4e199842d0806cee8202cb52e121e00921ffd861d167e5ccfee001
