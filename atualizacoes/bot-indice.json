@@ -2,21 +2,20 @@
   "arquitetura": "x86_64",
   "chave_id": "0b185d193eb88584",
   "descricao": "Atualização do bot DomOS-V1.0",
-  "expira_em": "2027-06-27T05:28:44Z",
-  "gerado_em": "2026-12-29T05:28:44Z",
+  "expira_em": "2027-06-27T05:36:45Z",
+  "gerado_em": "2026-12-29T05:36:45Z",
   "mudancas": [
-    "Corrigido verificar atualizações com o bot aberto dizer já atualizado: índice nunca vem do cache, sempre confere na rede",
-    "Atualização lançada com o bot aberto abre a janela sozinha na tela, mostrando o que será atualizado",
-    "Nova opção Atualizar em segundo plano, sem travar o bot, além de Atualizar agora e Depois",
-    "Ao reiniciar depois de atualizar, o bot volta para o TeamTalk, para o canal onde estava, retomando a música de onde estava",
-    "Inclui a seq13: busca mc cadu trampulim achando a oficial e faixas recomendadas no comando rec e nas configurações"
+    "Volume máximo sem limite de 200: pode pôr qualquer volume nas configurações, salva, persiste e o comando v respeita o teto escolhido",
+    "Corrigido voltar a abrir duas janelas: lista de servidores oculta não reaparece atrás do servidor",
+    "Avançar e Retroceder agora são caixas separadas nas configurações, com valores diferentes salvos; + usa avançar e - usa retroceder",
+    "Inclui seq14: verificar atualizações sem cache, janela de atualização sozinha, atualizar em segundo plano e voltar ao TeamTalk ao reiniciar"
   ],
-  "pacote_url": "https://raw.githubusercontent.com/V33Droid/domos-atualizacoes/main/atualizacoes/domos-bot-1.0-seq14.domupd.b64",
+  "pacote_url": "https://raw.githubusercontent.com/V33Droid/domos-atualizacoes/main/atualizacoes/domos-bot-1.0-seq15.domupd.b64",
   "produto": "DomOS-V",
   "reinicio_necessario": true,
-  "sequencia": 14,
-  "sha256_pacote": "361c7ec1aef84f6aad01bb0e766eabd32c652e5ea00c03ae1d4db8c936afab07",
-  "tamanho_pacote": 882435,
+  "sequencia": 15,
+  "sha256_pacote": "f0f885743fcdc7cb8faf61a0a08df4d7cd13e012d798950ee766407aded1090c",
+  "tamanho_pacote": 886990,
   "versao_nova": "1.0"
 }
-16ce1048551b9965654a4711cc77fbfa0402dce6ec79cbf5a6805779e7722ce2f6678e4c2a4e199842d0806cee8202cb52e121e00921ffd861d167e5ccfee001
+cad7ae0d9288cf827eda9689c704738db927a31021408a9fd7d68fe5ec96efc8fc2d4ee91515898074a42e6cc1f5a9deca1c3a52964076449de0d67e2b528c0b
