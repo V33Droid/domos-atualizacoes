@@ -2,20 +2,20 @@
   "arquitetura": "x86_64",
   "chave_id": "0b185d193eb88584",
   "descricao": "Atualização do bot DomOS-V1.0",
-  "expira_em": "2027-06-27T00:23:23Z",
-  "gerado_em": "2026-12-29T00:23:23Z",
+  "expira_em": "2027-06-27T00:42:46Z",
+  "gerado_em": "2026-12-29T00:42:46Z",
   "mudancas": [
-    "Salvar configurações com o bot logado: limite de volume 150 salva e reabre igual (0 a 200)",
-    "Entrada ou saída em Nenhum: salva, aplica e conecta sem travar",
-    "Pesquisa rápida mantida, foco e cursor preservados",
+    "Uma janela só: conectar oculta a lista de servidores, F2 volta para a lista com o servidor selecionado e focado",
+    "Novo comando t (ou tempo): mostra o tempo atual e o total da música, no privado e no canal",
+    "Abrir o bot de novo traz a janela já aberta, sem duplicar lista nem servidor",
     "Atualização preserva configurações, servidores e logs"
   ],
-  "pacote_url": "https://raw.githubusercontent.com/V33Droid/domos-atualizacoes/main/atualizacoes/domos-bot-1.0-seq10.domupd.b64",
+  "pacote_url": "https://raw.githubusercontent.com/V33Droid/domos-atualizacoes/main/atualizacoes/domos-bot-1.0-seq11.domupd.b64",
   "produto": "DomOS-V",
   "reinicio_necessario": true,
-  "sequencia": 10,
-  "sha256_pacote": "6d684f71b2c89335369f04aff651f105851f79b1299633a1aaa2d78ba4490c82",
-  "tamanho_pacote": 622548,
+  "sequencia": 11,
+  "sha256_pacote": "1f745e16abfcb5be7ce08231d57374f087ee72e636b922a7c452d8baca6f5b02",
+  "tamanho_pacote": 655902,
   "versao_nova": "1.0"
 }
-d794a7fb7776d4885e730531c0b250f7640d1cb0e624691693cf7a3eca208cd0a8ac120487d43234a9b973e8385bcf2b7d59a7029ff3e4f3ae49575f817b3a00
+6151f201e17e572a468b51494d3698a17256c5eb0c6ff971a4d20e50963ec842a53722927d1a55ddf6efacae9ef074282ba339155beeb7a11046544f8b096506
