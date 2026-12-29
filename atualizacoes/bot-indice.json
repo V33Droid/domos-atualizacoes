@@ -2,18 +2,19 @@
   "arquitetura": "x86_64",
   "chave_id": "0b185d193eb88584",
   "descricao": "Atualização do bot DomOS-V1.0",
-  "expira_em": "2027-06-27T05:54:19Z",
-  "gerado_em": "2026-12-29T05:54:19Z",
+  "expira_em": "2027-06-27T06:10:59Z",
+  "gerado_em": "2026-12-29T06:10:59Z",
   "mudancas": [
-    "Corrigido o erro de ponto de entrada TaskDialogIndirect no Windows Lite: o bot abre mesmo sem comctl32 v6, com janela de atualização acessível de reserva",
-    "Mantém tudo da seq15: verificar sem cache, janela sozinha, segundo plano voltando ao TeamTalk, volume sem limite, janela única, avançar e retroceder separados, recomendadas e busca corrigida"
+    "Corrigido Não consegui tocar (ex.: PORRADÃO): o bot prova o áudio antes de anunciar e, se um cliente, candidato ou fonte recusar, tenta outro automaticamente, sem repetir stream morto do cache",
+    "Busca e reprodução mais rápidas: cliente que abre vai primeiro, menos cascata de clientes e reserva enxuta",
+    "Mantém tudo da seq16: abre no Windows Lite, verificar sem cache, janela sozinha, segundo plano voltando ao TeamTalk, volume sem limite, janela única, avançar e retroceder separados, recomendadas"
   ],
-  "pacote_url": "https://raw.githubusercontent.com/V33Droid/domos-atualizacoes/main/atualizacoes/domos-bot-1.0-seq16.domupd.b64",
+  "pacote_url": "https://raw.githubusercontent.com/V33Droid/domos-atualizacoes/main/atualizacoes/domos-bot-1.0-seq17.domupd.b64",
   "produto": "DomOS-V",
   "reinicio_necessario": true,
-  "sequencia": 16,
-  "sha256_pacote": "b09f1fc4a98a7913aa08ca11a825a872f415e07362e9c31d87f04b50945ebd01",
-  "tamanho_pacote": 903194,
+  "sequencia": 17,
+  "sha256_pacote": "eb36edc8dd625271ab4648ccc01871f3727ba6b954714f4796020b3c587f5040",
+  "tamanho_pacote": 1133244,
   "versao_nova": "1.0"
 }
-b96fb736af9559f0f9fd62bd571d04f36cbbf561e9e7e1d502e324ed0b697a010e68e8743924a01e2894013a053a1989ff73076f9b0b5ca0f83fff62a3cb4609
+2531e404b83e977dd6103db69050e5fa3e2921f0ddbd34594e47ffe36450763c239e3430c7a4fd534c9cc4d37758ed933a556da17d2e3743cb6fdb0b6e350804
