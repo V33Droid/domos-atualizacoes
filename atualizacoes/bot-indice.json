@@ -2,17 +2,17 @@
   "arquitetura": "x86_64",
   "chave_id": "0b185d193eb88584",
   "descricao": "Atualização do bot DomOS-V1.0",
-  "expira_em": "2027-06-27T18:02:00Z",
-  "gerado_em": "2026-12-29T18:02:00Z",
+  "expira_em": "2027-06-27T18:16:21Z",
+  "gerado_em": "2026-12-29T18:16:21Z",
   "mudancas": [
     "Vai melhorar a busca e corrigir bugs"
   ],
-  "pacote_url": "https://raw.githubusercontent.com/V33Droid/domos-atualizacoes/main/atualizacoes/domos-bot-1.0-seq25.domupd.b64",
+  "pacote_url": "https://raw.githubusercontent.com/V33Droid/domos-atualizacoes/main/atualizacoes/domos-bot-1.0-seq26.domupd.b64",
   "produto": "DomOS-V",
   "reinicio_necessario": true,
-  "sequencia": 25,
-  "sha256_pacote": "838194e6926598178e172ef546b2564d5659792e1d44de65bd476ba19c558f11",
-  "tamanho_pacote": 995545,
+  "sequencia": 26,
+  "sha256_pacote": "bb42f00a35b5038fcf7e979bf97abaffdc24aea5e15d46b6b25a41a2e5057aef",
+  "tamanho_pacote": 847065,
   "versao_nova": "1.0"
 }
-b98ad284254fcd2cf55a7a27d4c581a8a67093c79159f4ee1523f47fc12ba27ac9a3fbba2354fab2c9e25f13fa3aa78362ce8d9181d77f6191fe064842034a0f
+4a66cf53a506204a0994b99f1f6e2210ffc5f9f4785ab82f3f3b13380600e19406a75c0c2e4d506519af48f634718336cb1fe2d9a8ee778e959b15db89048009
